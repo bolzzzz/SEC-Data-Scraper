@@ -1,0 +1,10 @@
+name: SECData_trial
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - beautifulsoup4=4.8.0=py37_0
+  - pandas=0.25.1=py37ha925a31_0
+  - python=3.7.4=h5263a28_0
+  - python-chromedriver-binary=78.0.3904.11.0=py37_0
+  - selenium=3.141.0=py37he774522_0

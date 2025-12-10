@@ -1,0 +1,9 @@
+/.idea/
+/.vscode/
+/ghostdriver.log
+/geckodriver.log
+/__pycache__/
+/selenium/
+/debug.log
+/__pycache__/
+/results/
